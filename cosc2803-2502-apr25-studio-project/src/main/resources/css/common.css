@@ -1,0 +1,701 @@
+/* External CSS style file */
+
+* {
+   box-sizing: border-box;
+   text-decoration: none;
+}
+
+body {
+   font-family: Arial;
+   padding: 10px;
+   padding-top: 0px;
+   margin-top: -14px;
+   background: #F3F5EB;
+}
+/* -------------------------------------   FONTS ---------------------------------- */
+
+
+/* -------------------------------------   GENERAL ---------------------------------- */
+button {
+   background-color: #142905;
+   color: #F3F5EB;
+   padding: 10px;
+   border-radius: 5px;
+   border: none;
+   transition-duration: 0.5s;
+
+}
+
+h1 {
+   color: #2F3E20;
+}
+
+button:hover {
+   background-color:#2a4516;
+   transition: background-color linear;
+   box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.24);
+   transition: box-shadow;
+   transition-duration: 0.2s;
+}
+
+/* use this one for ALL pages' titles */
+.header {
+   background-color: #d4dbd5;
+   text-align: center;
+   padding: 25px 0px 25px 0px;
+   margin-top: -14px;
+}
+
+.breadcrumbContainer {
+   display: flex;
+   color: #F3F5EB;
+}
+
+.breadcrumbContainer a {
+   color: #F3F5EB;
+   font-weight: bold;
+   padding: 2px;
+}
+
+.breadcrumbContainer a:hover {
+   text-decoration: underline;
+}
+
+.breadcrumb {
+   background-color: #47573C;
+   font-size: 12px;
+}
+
+.heading {
+   background-color: #2F3E20;
+   text-align: center;
+   padding: 1px;
+}
+
+label {
+   font-size: 15px;
+}
+
+/* -------------------------------------   GENERAL: TABLES ---------------------------------- */
+
+/* this is the container wrapping around the table itself */
+.table {
+   overflow-x: auto;
+   max-width: 100%;
+}
+
+table {
+   padding: 10px;
+   max-width: 100%;
+   width: 100%;
+}
+
+th {
+   padding: 15px;
+   font-size: 17px;
+}
+
+td {
+   padding: 10px;
+}
+
+/* first row of table: header rows styling */
+tr:nth-child(1) {
+   background-color: #62765A;
+   color: #F3F5EB;
+}
+
+tr:nth-child(even) {
+   background-color: #FFFFFF;
+}
+
+/* every odd row after the header. 2n+3 prevents first row being styled like this */
+tr:nth-child(2n+3) {
+   background-color: #d9e4da;
+}
+
+
+/* -------------------------------------   HEADER ---------------------------------- */
+header {
+	background-color: #F3F5EB;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+   padding: 0px 20px 0px 10px;
+   margin-bottom: -14px;
+}
+
+
+#logo {
+   text-decoration: none;
+   color: #2F3E20;
+   font-size: 30px;
+}
+
+.dropdown {
+	display: inline-block;
+	padding: 20px 20px 20px 20px;
+	box-sizing: border-box;
+	align-items: center;
+	z-index: 1;
+   color: #2F3E20;
+   margin: 0px;
+}
+
+.dropdown:hover {
+	background-color: #2F3E20;
+}
+
+.dropdown:hover button {
+	color: #F3F5EB;
+   background-color: transparent;
+   transition: none;
+   box-shadow: none;
+}
+
+.dropdownButton {
+	background-color: transparent;
+	border: transparent;
+   font-size: 16px;
+   color: #2F3E20;
+   padding: 0px;
+   transition-duration: 0s;
+   margin: 0px;
+}
+
+.dropdownLinks{
+	list-style-type: none;
+	display: none;
+			
+}
+
+.dropdown:hover .dropdownLinks {
+	display: block;
+	background-color: #47573C;
+   padding: 0px;
+	position: absolute;
+   margin-left: -20px;
+   margin-top: 20px;
+   box-shadow: 0px 0px 10px grey;
+   clip-path: inset(0px -10px -10px -10px);
+}
+
+.dropdown:hover .dropdownLinks li {
+   padding: 10px;
+}
+
+.dropdown:hover .dropdownLinks li:hover {
+	background-color: #2F3E20;
+}
+
+nav a {
+	text-decoration: none;
+	color: #F3F5EB;
+	display: block;
+}
+
+/* Make the logo have a rounded edge */
+img.top-image {
+   vertical-align: middle;
+}
+
+/* -------------------------------------   FOOTER ---------------------------------- */
+footer {
+	background-color: #CCD8CD;
+	display: flex;
+	align-items: space-evenly;
+	justify-content: space-evenly;
+	padding: 40px 0px 20px 0px;
+   margin-bottom: -18px;
+}
+
+.footerColumn {
+   width: 16%;
+}
+
+footer .footerColumn a {
+	text-decoration: none;
+   font-size: 12px;
+   color:#212121; 
+}
+
+footer .footerColumn a:hover {
+   text-decoration: underline;
+   color:#3a3a3a;
+}
+
+
+/* -------------------------- LEVEL 1, SUBTASK A: HOMEPAGE CONTENT ----------------- */
+
+.title {
+   background-color: #CCD8CD;
+   text-align: center;
+   padding: 100px 0px 100px 0px;
+} 
+
+.mainContent {
+   background-color: #202918;
+   padding: 20px;
+   display: flex;
+ }
+
+.contentDiv {
+   display: inline-block;
+   background-color: #F3F5EB;
+   border-radius: 7px;
+   align-items: center;
+}
+
+
+.homeHeading {
+   background-color: #CCD8CD;
+   padding: 10px 5px 10px 5px;
+   text-align: center;
+   border-top-left-radius: 7px;
+   border-top-right-radius: 7px;
+   color: #202918; 
+}
+
+.htGridParent {
+   display: grid; 
+   grid-template-columns: auto auto;
+   grid-template-rows: auto auto;
+   overflow-wrap: normal;
+   /* word-break: break-all; */
+   margin: auto;
+}
+.htGridChild {
+   padding: 20px 30px 20px 30px;
+}
+
+.htGridChild button {
+   font-size:x-small;
+}
+
+/* -------------------------- LEVEL 1, SUBTASK B:  ----------------- */
+
+
+
+
+/* -------------------------- LEVEL 1, SUBTASK C:  ----------------- */
+.C1panel {
+   background-color: #47573C;
+   padding: 1% 1% 1% 1%;
+
+  
+
+   /*position: absolute; */
+   margin: 2% 5% 2% 5%;
+
+   height: 50%;
+  
+}
+
+.C1panel2 {
+   
+   margin-top: -3.1%;
+   height: 100%;
+   
+
+   
+
+}
+.C1panel3 {
+   
+   margin-top: -23%;
+   height: 98%;
+   
+
+   
+
+}
+.C1HeaderText {
+   color: #F3F5EB;
+   font-size: 24px;
+   text-align: center ;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   background-color: #2F3E20;
+
+}
+
+.C1Header1 {
+   margin-top: -4.4%;
+   margin-left: 400px;
+   margin-right: 400px;
+  
+   align-items: center;
+   background-color: #00ff6a;
+}
+
+
+
+.C1dropdown {
+	display: inline-block;
+	/*issue with padding here: when adding RHS and LHS padding, it shifts to the left of where dropdown links appear*/
+	padding: 10px 115px 10px 20px;
+	box-sizing: border-box;
+	align-items: center;
+	z-index: 1;
+   color: black;
+   background-color: #5A5A5A;
+   margin: 0px -10px;
+}
+
+
+
+.C1dropdown:hover button {
+   background-color: transparent;
+
+   transition: none;
+   box-shadow: none;
+}
+
+.C1dropdownButton {
+	background-color: transparent;
+	border: transparent;
+   font-size: 12px;
+   color: #F3F5EB;
+   padding: 0px;
+   transition-duration: 0s;
+   margin: 0px;
+}
+
+.C1dropdownButtList{
+
+  
+	display: none;
+  
+			
+}
+
+.C1dropdown:hover .C1dropdownButtList {
+   color: #F3F5EB;
+	display: block;
+	background-color: #939393;
+   padding: 0px;
+	position: absolute;
+   margin-left: -20px;
+   margin-top: 10px;
+   box-shadow: 0px 0px 10px grey;
+   clip-path: inset(0px -10px -10px -10px);
+}
+
+.C1dropdown:hover .C1dropdownButtList li {
+   margin: 0px 0px 0px 20px ;
+   padding: 0px 110px 0px 0px;
+}
+
+.C1dropdown:hover .C1dropdownButtList li:hover {
+	background-color: #737373;
+}
+
+
+
+
+.C1AttrCol {
+   padding-right: 100px;
+   padding-left: 100px;     
+}
+
+.C1Form {
+   width: 50%;
+
+}
+.C1Field {
+ background-color: #2F3E20;
+ color: #F3F5EB;
+ padding-top: 2%;
+ padding-bottom: 2%;
+
+ padding-left: 5%;
+ padding-right: 5%;
+
+ margin-left: 1%;
+ margin-right: 1%;    
+ 
+ height: 3%;
+
+}
+.C1Submit{
+   background-color: #2F3E20;
+   color: #F3F5EB;
+ padding-top: 2%;
+ padding-bottom: 2%;
+
+ padding-left: 1%;
+ padding-right: 1%;
+
+ margin-left: 1%;
+ margin-right: 1%;
+ display: inline-block;
+
+}
+.C1twoFields {
+   margin-top: 4.5%;
+   margin-bottom: -15px;
+
+   padding-left: 1%;
+   padding-right: 1%;
+
+   display: inline-flex;
+   align-items: center;
+   width: 90%;
+}
+
+/* -------------------------- LEVEL 2, SUBTASK A: Climate by Weather Station ----------------- */
+.pageContent {
+   padding-top: 20px;
+   display: flex;
+   color: #F3F5EB;
+}
+
+.searchForm {
+   background-color: #47573C;
+   width: 21.3%;
+   margin-bottom: 20px;
+   height: 50%;
+}
+
+.formContent {
+   padding: 10px;
+   margin: auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.formContent input {
+   margin: auto;
+}
+
+.twoFields {
+   margin-top: -15px;
+   margin-bottom: -15px;
+   padding: 0px;
+   display: inline-flex;
+   align-items: center;
+   width: 90%;
+}
+
+.twoFields input {
+   height: 20px;
+}
+
+
+.tableContainer {
+   background-color: #47573C;
+}
+
+.tableGroup {
+   display: inline-block;
+   padding-left: 20px;
+   width: 80%;
+}
+
+.table {
+   margin-bottom: 20px;
+   padding: 5px;
+}
+
+
+
+
+
+/* -------------------------- LEVEL 2, SUBTASK B:  ----------------- */
+
+
+
+
+
+
+/* -------------------------- LEVEL 2, SUBTASK C:  ----------------- */
+
+.left-field {
+   
+   width: 100%;
+
+
+}
+
+.right-field{
+width: 100%;
+}
+
+
+.C2formContent {
+   padding: 10px;
+   margin: auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 100%;
+}
+
+
+.C2searchForm {
+   background-color: #47573C;
+   width: 23%;
+   
+   margin-bottom: 10px;
+   height:515px;
+}
+.C2qualityTable {
+   width: 100%;
+}
+
+.C2summaryTable {
+   width: 100%;
+   height: 50%;
+   
+}
+.C2OutputPanel {
+   background-color: #47573C;
+
+   padding-top: 0%;
+
+   margin-bottom: 2%;
+   height: 100%;
+   margin-left: 2%;
+   margin-right: 2%;
+
+   width: 100%;
+   /*padding-right: ; */
+
+}
+.C2OutputPanel2 {
+   background-color: #47573C;
+  
+   margin-bottom: 0%;
+   height: 515px;
+   margin-left: 2%;
+   margin-right: 2%;
+
+   width: 50%;
+   /*padding-right: ; */
+
+}
+.C2SummaryPanel {
+   background-color: #47573C;
+   width: 30%;
+   
+   margin-bottom: 10px;
+   height: 515px;
+
+}
+
+.C2FlagColumn {
+   width: 600px;
+
+}
+
+.C2twoFields {
+   margin-top: -10px;
+   margin-bottom: -10px;
+
+   padding-left: 5%;
+   padding-right: 5%;
+   display: inline-flex;
+   align-items: center;
+   width: 100%;
+}
+
+.C2InputField {
+   margin-top: 1%;
+   margin-bottom: 0%;
+
+   padding-left: 5%;
+   padding-right: 5%;
+   display: inline-flex;
+   align-items: center;
+   width: 100%;
+
+
+}
+
+
+
+/* -------------------------- LEVEL 3, SUBTASK A: Similarities in Stations ----------------- */
+/* pretty much all styling for this page can be found under level 2, subtask a  */
+
+
+
+
+
+/* -------------------------- LEVEL 3, SUBTASK B:  ----------------- */
+
+
+
+
+
+
+/* -------------------------- LEVEL 3, SUBTASK C:  ----------------- */
+.C3searchForm {
+   background-color: #47573C;
+   width: 23%;
+   margin-top: 3.5%;
+   margin-bottom: 90px;
+   height: 100%;
+   margin-left: 2%;
+}
+
+.C3qualityTable {
+   background-color: #47573C;
+   
+   margin-top: 0%;
+   margin-bottom: 1%;
+   height: 100%;
+   margin-left: 3%;
+
+   margin-right: 2%;   
+   width: 100%;
+   /*padding-right: ; */
+}
+
+.C3Table{
+   
+
+
+}
+
+.C3selected {
+   color: red;
+
+
+}
+.C3AverageText {
+   background-color: #2F3E20;
+   height:100%;
+   display: inline-block;
+   padding-top: 0.3%;
+   padding-bottom: 0.3%;
+   padding-left: 1%;
+   padding-right: 1%;
+
+
+}
+
+
+
+.C3twoFields {
+   margin-top: -10px;
+   margin-bottom: -10px;
+
+   padding-left: 5%;
+   padding-right: 5%;
+   display: inline-flex;
+   align-items: center;
+   width: 100%;
+}
+.C3InputField {
+   margin-top: 1%;
+   margin-bottom: 0%;
+
+   padding-left: 5%;
+   padding-right: 5%;
+   display: inline-flex;
+   align-items: center;
+   width: 100%;
+
+
+}
